@@ -1,0 +1,63 @@
+Enter GST rate (percent): 5
+
+Enter customer name: Rahul Verma
+Enter customer phone: 9876543210
+Enter customer address: MP Nagar, Bhopal
+
+
+ITEM LIST                       PRICE
+1. SUGAR                    Rs. 70/kg
+2. RICE (HMT)               Rs. 54/kg
+3. RICE (BASMATI)           Rs. 98/kg
+4. PULSE (RAHAR)            Rs. 175/kg
+5. PULSE (MOONG)            Rs. 120/kg
+6. SATTU                    Rs. 95/kg
+
+
+Select an item (1-6): 3
+Enter quantity in kg: 2
+
+
+CURRENT BILL
+ITEM                    QTY (kg)   AMOUNT (Rs.)
+------------------------------------------------
+RICE (BASMATI)              2.00        196.00
+------------------------------------------------
+                         Subtotal: Rs. 196.00
+                      GST (5.00%): Rs. 9.80
+                    TOTAL SO FAR: Rs. 205.80
+
+Add another item? (y/n): y
+
+...
+
+Select an item (1-6): 5
+Enter quantity in kg: 2
+Add another item? (y/n): n
+
+
+================================================================
+                       Grocy Shop
+Address: New market Bhopal(mp)
+Phone: 90XXXXX125
+================================================================
+                         CUSTOMER BILL
+
+Invoice No: 1733912317    Date: 11-12-2026 15:48:37
+Customer: Rahul Verma
+Customer Phone: 9876543210
+Customer Address: MP Nagar, Bhopal
+
+----------------------------------------------------------------
+ITEM                    QTY (kg)        RATE        AMOUNT
+-----------------------------------------------------------
+RICE (BASMATI)              2.00        98.00        196.00
+PULSE (MOONG)               2.00       120.00        240.00
+-----------------------------------------------------------
+                              Subtotal: Rs. 436.00
+                           GST (5.00%): Rs. 21.80
+                          Grand Total: Rs. 457.80
+
+
+                 Thank you for shopping with us!
+================================================================
